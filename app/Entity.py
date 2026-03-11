@@ -1,11 +1,11 @@
 from pydantic import BaseModel
 from enums import Status, EntityType
+import datetime as dt
 
 class Entity(BaseModel):
-    id: int
+    id: str
     name: str
-    # replace with enum
     status: Status
-    # replace with enum
     entity_type: EntityType
+    last_update: dt.datetime
     
